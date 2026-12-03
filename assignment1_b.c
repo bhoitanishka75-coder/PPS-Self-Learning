@@ -1,5 +1,7 @@
 #include <stdio.h>
-
+/* snippet B-Logical error fixed:
+"marks=40" ASSIGNS 40 to marks (always true).
+correct pass check is "marks>=40" (comparison).*/
 int main(void)
 {
     int marks = 35;
